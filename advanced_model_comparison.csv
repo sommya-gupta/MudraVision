@@ -1,0 +1,5 @@
+Model,Validation Accuracy (%),Macro F1 (%)
+Extra Trees,74.32,74.54
+Random Forest,72.97,73.62
+SVM,72.3,72.53
+KNN,65.54,63.25
